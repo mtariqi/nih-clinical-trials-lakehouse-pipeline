@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : nih-clinical-trials-lakehouse-pipeline
+# File        : src/config.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 import os
 from dotenv import load_dotenv
 
